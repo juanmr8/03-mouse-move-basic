@@ -1,8 +1,6 @@
-import CursorNew from './components/tests/cursor-new';
-import CursorSmooth from './components/cursor-smooth';
-import CursorSticky from './components/cursor-sticky';
 import Image from './components/image';
-import CustomCursor from './components/tests/tutorial-cursor';
+import CustomCursor from './components/custom-cursor';
+import CursorLabel from './components/label-cursor';
 const images = [
   { name: 'image-1', src: '/imgs/img-1.png' },
   { name: 'image-2', src: '/imgs/img-2.png' },
@@ -28,18 +26,9 @@ export default function Page() {
             />
           </div>
         ))}
-        <div>
-          <div
-            data-sticky='sticky-1'
-            className='grid size-60 border-2 border-solid border-black p-4 hover:size-80'
-          >
-            <div className='size-40 bg-red-500'></div>
-          </div>
-        </div>
       </div>
-
-      {/* <CursorSmooth /> */}
-	  <CustomCursor />
+	  {/* <CustomCursor /> */}
+	  <CursorLabel />
     </div>
   );
 }
